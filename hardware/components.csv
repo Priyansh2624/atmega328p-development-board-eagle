@@ -1,0 +1,26 @@
+Reference,Value in design,EAGLE package,EAGLE library
+C1,1mF,CPOL-RADIAL-5MM-10MM,SparkFun-Capacitors
+D1,1N4004,DO41-10,diode
+D2,1N4004,DO41-10,diode
+D3,1N4004,DO41-10,diode
+D4,1N4004,DO41-10,diode
+IC1,7805T,TO220H,adafruit
+LED1,,LED5MM,adafruit
+R1,,AXIAL-0.3,SparkFun-Resistors
+SL1,,02P,con-amp-quick
+SL2,,02P,con-amp-quick
+U1,328P,DIP28,SparkFun-IC-Microcontroller
+Y1,,HC49US,SparkFun-Clocks
+C2,0.1uF,CAP-PTH-SMALL-KIT,SparkFun-Capacitors
+C3,0.1uF,CAP-PTH-SMALL-KIT,SparkFun-Capacitors
+S1,MOMENTARY-SWITCH-SPST-PTH-6.0MM,TACTILE_SWITCH_PTH_6.0MM,SparkFun-Switches
+R2,,AXIAL-0.3,SparkFun-Resistors
+R3,,AXIAL-0.3,SparkFun-Resistors
+R4,,AXIAL-0.3,SparkFun-Resistors
+LED2,,LED3MM,adafruit
+LED3,,LED3MM,adafruit
+LED4,,LED3MM,adafruit
+SL3,,06P,con-amp-quick
+SL4,,05P,con-amp-quick
+SL5,,06P,con-amp-quick
+ISP1,AVRISP-6,AVRISP,adafruit

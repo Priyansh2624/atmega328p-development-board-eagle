@@ -1,0 +1,6 @@
+*.s#?
+*.b#?
+*.lck
+*.lok
+.DS_Store
+Thumbs.db
